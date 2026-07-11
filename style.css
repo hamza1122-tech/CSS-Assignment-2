@@ -1,0 +1,86 @@
+h1 {
+  background-color: palevioletred;
+  text-align: center;
+}
+.nav {
+  height: 50px;
+  width: 100%;
+  /* border: 1px solid; */
+  text-align: center;
+}
+.nav > a {
+  text-decoration: none;
+  color: black;
+  margin-left: 60px;
+  position: relative;
+  top: 35px;
+}
+i {
+  position: relative;
+  left: 90px;
+  top: 9px;
+}
+#sun {
+  position: relative;
+  left: 100px;
+}
+.banner {
+  height: 400px;
+  width: 1000px;
+  /* border: 1px solid; */
+  margin: auto;
+  margin-top: 20px;
+}
+.banner {
+  background-image: url(hero2.jpg);
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.para {
+  height: 60px;
+  width: 110px;
+  /* border: 1px solid; */
+  position: relative;
+  top: 55%;
+  left: 60px;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  letter-spacing: 5px;
+  border-bottom: 1px dashed;
+  color: blueviolet;
+}
+.sales {
+  text-align: center;
+  margin: auto;
+  font-family:
+    Arial Narrow Bold,
+    sans-serif;
+}
+span {
+  text-decoration: line-through;
+}
+table > thead {
+  background-color: palevioletred;
+}
+table {
+  width: 1000px;
+  margin: auto;
+}
+.discription {
+  width: 1000px;
+  /* border: 1px solid; */
+  margin: auto;
+  margin-top: 20px;
+  color: gray;
+}
+.footer {
+  height: 50px;
+  width: 100%;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+.footer > p {
+  position: relative;
+  top: 15px;
+  font-size: 12px;
+}
